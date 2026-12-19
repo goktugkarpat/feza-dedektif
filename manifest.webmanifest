@@ -1,0 +1,17 @@
+{
+  "name": "Dedektif Feza",
+  "short_name": "Dedektif Feza",
+  "description": "Feza beş mahallede (Simit Sokağı, Vapur İskelesi, Kapalı Çarşı, Ada ve Lunapark) kaybolan eşyaları ipuçlarıyla bulur: eleme, sınıflandırma ve \"değil\" düşüncesi.",
+  "lang": "tr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#2E3A5C",
+  "theme_color": "#2E3A5C",
+  "icons": [
+    { "src": "icons/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
