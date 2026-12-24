@@ -50,13 +50,14 @@ perdedeki gölgenin kime ait olduğunu bulmak. Gece vakalarında ortalık loşla
 - **İnternette:** https://goktugkarpat.github.io/feza-dedektif/
 - **iPad'de uygulama gibi (önerilen):**
   1. iPad'de **Safari**'yi aç ve yukarıdaki adrese git.
-  2. Üstteki **Paylaş** düğmesine dokun (kutudan çıkan ok).
+  2. **Paylaş** düğmesine dokun (kutudan yukarı çıkan ok).
   3. Listeden **Ana Ekrana Ekle**'yi seç, sonra **Ekle**'ye dokun.
-  4. Ana ekrandaki büyüteçli pati simgesine dokununca oyun tam ekran, uygulama gibi açılır.
-  5. İlk açılışta internet gerekir; sonrasında **internetsiz de çalışır**.
+  4. Ana ekrandaki simgeye dokununca oyun tam ekran, uygulama gibi açılır.
+  5. İlk açılışta internet gerekir; dosyalar indikten sonra **internetsiz de çalışır**.
 - **Bilgisayarda:** klasördeki `index.html` dosyasına çift tıkla. Kurulum gerekmez.
+- **Sessiz açma:** adresin sonuna `?sessiz` ekle.
+- **Yeni sürüm gelince:** internet varken oyunu kapatıp yeniden aç; kendiliğinden güncellenir.
 - Oyun yatay tutulan iPad'i tam doldurur. Dik tutulursa küçük bir "çevir" resmi görünür.
-- iPad'in en üst (saat, pil) ve en alt (ana ekran çizgisi) şeridinde dokunulacak hiçbir şey yoktur; oraya gelen dokunuşlar yok sayılır.
 
 ## Nasıl oynanır
 
@@ -71,7 +72,7 @@ perdedeki gölgenin kime ait olduğunu bulmak. Gece vakalarında ortalık loşla
 
 ## Ebeveyn için notlar
 
-- **Sessiz açmak:** adresin sonuna `?sessiz` ekle.
+- iPad'in en üst (saat, pil) ve en alt (ana ekran çizgisi) şeridinde dokunulacak hiçbir şey yoktur; oraya gelen dokunuşlar yok sayılır.
 - **Doğrudan bir vaka:** `?vaka=N` (N = 1–50). **Bütün vakaları açmak:** `?hepsiAcik`.
 - **Oyunun kendini oynaması:** `?vaka=1&oto` (`&hiz=4` ile hızlanır).
 - **Sesleri yeniden kaydetmek:** cümleler `metinler.json`'da (yeniler önce `metin` klasörüne yazılır). Oyun klasöründe sırayla
